@@ -1,0 +1,21 @@
+{
+  "name": "javascript-dz",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Итоговое ДЗ: RPG-персонажи и пошаговые поединки",
+  "main": "src/rpg.js",
+  "scripts": {
+    "test": "jest --runInBand",
+    "test:coverage": "jest --runInBand --coverage",
+    "demo": "node demo.js"
+  },
+  "engines": { "node": ">=18" },
+  "devDependencies": { "jest": "^30.2.0" },
+  "jest": {
+    "testEnvironment": "node",
+    "collectCoverageFrom": ["src/rpg.js"],
+    "coverageThreshold": { "global": { "lines": 70 } },
+    "coverageReporters": ["text", "html", "lcov"],
+    "clearMocks": true
+  }
+}

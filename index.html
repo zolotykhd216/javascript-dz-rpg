@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RPG-поединки</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="src/rpg.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <a class="brand" href="index.html">RPG</a>
+      <span class="course">Итоговое ДЗ · JavaScript</span>
+    </header>
+    <section class="intro">
+      <div>
+        <h1>RPG-<br><span>поединки</span></h1>
+      </div>
+      <div class="match-state"><span class="live-dot"></span><span id="status" role="status">Бой не начат</span><strong id="round">00</strong><span>РАУНД</span></div>
+    </section>
+    <section class="arena-panel" aria-labelledby="arena-title">
+      <div class="panel-heading"><h2 id="arena-title">Арена</h2><span>Живы: <b id="alive">6</b> / 6</span></div>
+      <div id="arena" class="arena" aria-label="Позиции персонажей"></div>
+      <div class="arena-scale"><span>← ВЛЕВО</span><span>ВПРАВО →</span></div>
+      <div class="controls">
+        <button id="start" class="primary">Начать бой</button>
+        <button id="step">Один раунд</button>
+        <button id="reset" class="reset">Сбросить</button>
+        <label class="speed">Темп <select id="speed"><option value="900">Спокойный</option><option value="350" selected>Обычный</option><option value="70">Быстрый</option></select></label>
+      </div>
+    </section>
+    <section class="roster" aria-label="Персонажи" id="roster"></section>
+    <section class="journal-panel" aria-labelledby="journal-title">
+      <div class="panel-heading"><h2 id="journal-title">Журнал боя</h2><span id="event-count">0 событий</span></div>
+      <ol id="journal" aria-live="off"><li class="empty">Событий пока нет.</li></ol>
+    </section>
+  </main>
+</body>
+</html>
